@@ -1,0 +1,50 @@
+# PlanMyPlate
+
+> Plan the week's dinners and get the grocery list written for you.
+
+PlanMyPlate is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: the App Store and Google Play. Free to download. Planning, grocery lists and sharing are free; Premium is an optional monthly or yearly subscription with a 7-day free trial for new subscribers. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [App Store](https://apps.apple.com/us/app/planmyplate-meal-planner/id6748446839)
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.plan_my_plate)
+
+## Features
+
+- [PlanMyPlate overview](https://acorbin3.github.io/plan-my-plate/): Pick the week's dinners once and PlanMyPlate writes the grocery list, grouped by store section. Free to download on iPhone and Android.
+- [Turn your meal plan into a grocery list](https://acorbin3.github.io/plan-my-plate/grocery-list-from-meal-plan/): Plan the week's dinners and PlanMyPlate puts every ingredient on one grocery list, tagged with its meal. Free on iPhone and Android.
+- [A grocery list sorted the way your store is laid out](https://acorbin3.github.io/plan-my-plate/grocery-list-sorted-by-aisle/): PlanMyPlate groups your grocery list by store section and learns your store's aisle order from how you check items off. Free on iPhone and Android.
+- [Import a recipe from a link into your meal plan](https://acorbin3.github.io/plan-my-plate/import-recipe-from-url/): Paste a link from a recipe site and PlanMyPlate brings in the ingredients and steps, ready for your week and grocery list. 3 imports free.
+- [Auto-plan a week of dinners from meals you already make](https://acorbin3.github.io/plan-my-plate/auto-weekly-meal-planner/): Auto-plan fills the empty days of your week with dinners from your own meal library. Shuffle or move any pick first. Premium, with a 7-day trial.
+- [Share your meal plan and grocery list with your partner](https://acorbin3.github.io/plan-my-plate/shared-meal-planner-for-couples/): Share the week's dinners and the grocery list with your partner in PlanMyPlate. They see the plan on their own phone. Sharing is free.
+- [Type a dish name and get the recipe written for you](https://acorbin3.github.io/plan-my-plate/ai-recipe-from-dish-name/): Type a meal's name and PlanMyPlate uses AI to write the ingredients and instructions, ready for your week and grocery list. Part of Premium.
+
+## Guides
+
+- [How to meal plan for a week](https://acorbin3.github.io/plan-my-plate/guides/how-to-meal-plan-for-a-week/): A beginner's method: check the calendar, pick dinners you know, write one grocery list and shop once.
+- [How to make a grocery list from a meal plan](https://acorbin3.github.io/plan-my-plate/guides/make-grocery-list-from-meal-plan/): Five steps from a week of planned dinners to one complete shopping list, with nothing bought twice.
+- [How to organize a grocery list by aisle](https://acorbin3.github.io/plan-my-plate/guides/organize-grocery-list-by-aisle/): Group items by store section, then order the sections the way you walk your own store.
+- [How to stop asking what's for dinner every night](https://acorbin3.github.io/plan-my-plate/guides/stop-asking-whats-for-dinner/): Answer the dinner question once a week, make the choosing smaller and put the plan where the whole house can see it.
+- [Meal planning for two](https://acorbin3.github.io/plan-my-plate/guides/meal-planning-for-two/): Plan fewer cooking nights than days, let each recipe cover two meals and buy amounts two people can finish.
+- [How to meal plan for a family](https://acorbin3.github.io/plan-my-plate/guides/how-to-meal-plan-for-family/): Plan from the family calendar, use dinners the table already eats and give everyone a pick.
+- [How to plan takeout nights into your meal plan](https://acorbin3.github.io/plan-my-plate/guides/how-to-plan-takeout-nights/): Pick the takeout night ahead of time, shop for fewer dinners and keep restaurant details where you can find them.
+- [How to save recipes from websites in one place](https://acorbin3.github.io/plan-my-plate/guides/how-to-save-recipes-from-websites/): Four ways to keep web recipes together, what to save with each one and how to sort them so you can find dinner.
+- [How to share a grocery list with your partner or household](https://acorbin3.github.io/plan-my-plate/guides/how-to-share-a-grocery-list/): Four ways to share a grocery list compared, plus the habits that keep everyone on one list.
+- [Dinner theme nights: ideas and how to set up a week](https://acorbin3.github.io/plan-my-plate/guides/dinner-theme-night-ideas/): Theme ideas by cuisine, dish, method and effort, with a sample week and ways to keep it from going stale.
+- [How to make a dinner rotation](https://acorbin3.github.io/plan-my-plate/guides/how-to-make-dinner-rotation/): Build a repeating list of dinners your household likes, pick a cycle length and keep one slot open for new recipes.
+- [How to meal plan for a month](https://acorbin3.github.io/plan-my-plate/guides/how-to-meal-plan-for-month/): Mark the calendar, fill the open nights from your regular dinners and shop one week at a time.
+- [How to stick to meal planning](https://acorbin3.github.io/plan-my-plate/guides/how-to-stick-to-meal-planning/): Fix a planning day, keep the plan small, make each week quicker and restart without guilt after a miss.
+- [Meal planning vs meal prep: what is the difference](https://acorbin3.github.io/plan-my-plate/guides/meal-planning-vs-meal-prep/): Planning is deciding and shopping. Prep is cooking ahead. What each involves and which to start with.
+
+## Common questions
+
+- Is PlanMyPlate free? Yes. Planning, grocery lists and sharing are free, with room for 30 of your own meals and 3 recipe imports. Premium is an optional subscription that removes both limits and adds Auto-plan and recipe fill.
+- Do I need to create an account? No. You can plan weeks and build grocery lists as a guest. You only need to sign in, with Google or with Apple on iPhone and iPad, to share a plan with someone or to import recipes.
+- Is it available for both iPhone and Android? Yes. PlanMyPlate is on the App Store for iPhone and iPad and on Google Play for Android phones.
+- Can I put takeout nights on the plan? Yes. Mark a meal as takeout and save the restaurant's address and phone number with it. You can call or get directions from the meal's page.
+- Will the app remind me what's for dinner? If you turn reminders on. There is a dinner reminder that names tonight's meal, a weekly planning reminder on the day and time you pick, and a nudge when the coming week has no meals yet.
+- Does PlanMyPlate give nutrition or diet advice? No. It is a planning and organizing tool. It does not give medical, nutritional or dietary advice, so check ingredients yourself if you have allergies or dietary needs.
+
+## Optional
+
+- [Full text of every page](https://acorbin3.github.io/plan-my-plate/llms-full.txt)
